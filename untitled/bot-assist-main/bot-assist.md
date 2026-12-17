@@ -1,47 +1,65 @@
 ---
-description: Discord-бот для управления ролями сотрудников LSPD.
+description: Discord bot for managing LSPD staff roles.
 ---
 
 # Bot-Assist
 
 ## Bot-Assist
 
-Bot-Assist выдаёт роли сотрудникам LSPD на Discord-сервере организации.
+Bot-Assist assigns roles to LSPD staff on the organization's Discord server.
 
-### Назначение
+### Purpose
 
-Бот упрощает управление доступом на сервере. Сотрудники получают роли, соответствующие их статусу или подразделению.
+The bot simplifies access management on the server. Staff members receive roles that correspond to their status or department.
 
-### Что делает бот
+### What the bot does
 
-* Выдаёт роли участникам Discord-сервера LSPD.
-* Помогает поддерживать актуальную структуру ролей.
-* Снижает объём ручной работы администрации.
+* Assigns roles to members of the LSPD Discord server.
+* Helps keep the role structure up to date.
+* Reduces the administration team's manual workload.
 
-### Команды
+### Commands
 
 #### `/clear`
 
-Очищает сообщения в текущем канале.
+Deletes messages in the current channel.
 
-Укажите количество сообщений для удаления — от `1` до `500`.
+Specify the number of messages to delete — from `1` to `500`.
 
 {% hint style="warning" %}
-Перед запуском команды убедитесь, что очищаете нужный канал.
+Before running the command, make sure you have selected the correct channel.
 {% endhint %}
 
 #### `/settings`
 
-Открывает интерактивную панель настроек сервера.
+Opens the interactive server settings panel.
 
-Используйте панель для настройки работы Bot-Assist на вашем Discord-сервере.
+Use the panel to configure Bot-Assist on your Discord server.
 
 #### `/setup`
 
-Открывает окно первоначальной настройки Bot-Assist.
+Opens the initial Bot-Assist setup window.
 
-Используйте его для настройки бота и ролей на Discord-сервере.
+Use it to configure the bot and roles on your Discord server.
 
-### Для кого эта документация
+#### `/rr`
 
-Документация предназначена для администраторов Discord-сервера и сотрудников LSPD.
+Removes the selected roles from a specified user.
+
+Use this command to remove one or more roles that the user should no longer have.
+
+#### `/rr_ban`
+
+Blocks a specified user from submitting applications for roles through Bot-Assist.
+
+Use this command when you need to prevent a user from sending role applications.
+
+#### `/rr_unban`
+
+Lifts the restriction on submitting role applications.
+
+After being unblocked, the user can submit applications for roles through Bot-Assist again.
+
+### Who this documentation is for
+
+This documentation is intended for Discord server administrators and LSPD staff members.
