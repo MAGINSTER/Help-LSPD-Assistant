@@ -1,11 +1,5 @@
 # Table of contents
 
-* ```yaml
-  props: {}
-  type: builtin:translation
-  dependencies:
-    translation:
-      ref:
-        kind: translation
-        translation: tr_0yKWB
-  ```
+* [Bot-Assist-main](README.md)
+  * [Bot-Assist](bot-assist-main/bot-assist.md)
+  * [Instructions](bot-assist-main/instructions.md)
